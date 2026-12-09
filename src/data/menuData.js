@@ -1,3 +1,4 @@
+
 /**
  * ============================================================================
  * RAMPALLY HI STREET — PROVISIONAL SAMPLE MENU DATA
@@ -9,13 +10,16 @@
  * represent confirmed final dishes, daily availability, or verified pricing.
  *
  * HOW TO EDIT:
- * 1. Update `SIGNATURE_DISHES` to adjust the 6 featured culinary highlights.
- * 2. Update `MENU_ITEMS` to add, remove, or edit dishes across categories.
- * 3. Set `price` to a formatted string (e.g. "₹320") once confirmed, or keep
- *    `price: null` to display without unverified pricing.
- * 4. Set `IS_PROVISIONAL_MENU` to `false` once the owner finalizes the menu.
+ * 1. Update SIGNATURE_DISHES to adjust the 6 featured culinary highlights.
+ * 2. Update MENU_ITEMS to add, remove, or edit dishes across categories.
+ * 3. Set price to a formatted string (e.g. "₹320") once confirmed, or keep
+ *    price: null to display without unverified pricing.
+ * 4. Set IS_PROVISIONAL_MENU to false once the owner finalizes the menu.
  * ============================================================================
  */
+
+// Automatically handles the GitHub Pages project URL.
+const asset = (filename) => `${import.meta.env.BASE_URL}assets/${filename}`;
 
 export const IS_PROVISIONAL_MENU = true;
 
@@ -40,7 +44,7 @@ export const SIGNATURE_DISHES = [
     category: 'Biryani',
     description:
       'Long-grain fragrant basmati rice slow-cooked on dum with aromatic whole spices, saffron, tender marinated chicken, and crisp caramelised onions.',
-    image: '/assets/dish-biryani.jpg',
+    image: asset('dish-biryani.jpg'),
     imagePosition: 'center 58%',
     alt: 'Aromatic Hyderabadi Chicken Biryani garnished with crispy fried onions, fresh mint, and raita'
   },
@@ -50,7 +54,7 @@ export const SIGNATURE_DISHES = [
     category: 'Kebabs',
     description:
       'Cottage cheese cubes marinated in hung curd, roasted gram flour, and warm tandoori spices, flame-charred alongside bell peppers and red onions.',
-    image: '/assets/dish-paneer-tikka.jpg',
+    image: asset('dish-paneer-tikka.jpg'),
     imagePosition: 'center center',
     alt: 'Flame-charred Paneer Tikka skewers with grilled bell peppers, onions, and fresh mint chutney'
   },
@@ -60,7 +64,7 @@ export const SIGNATURE_DISHES = [
     category: 'Starters',
     description:
       'Crisp, spice-tossed boneless chicken finished with fragrant curry leaves, slit green chillies, and toasted garlic for an unmistakable South Indian kick.',
-    image: '/assets/dish-chicken-65.jpg',
+    image: asset('dish-chicken-65.jpg'),
     imagePosition: 'center center',
     alt: 'Crispy South Indian Chicken 65 garnished with fried curry leaves, green chillies, and sliced red onions'
   },
@@ -70,7 +74,7 @@ export const SIGNATURE_DISHES = [
     category: 'Kebabs',
     description:
       'Succulent tandoor-fired skewers and creamy char-grilled cuts served hot off the grill with house mint-coriander chutney and pickled onions.',
-    image: '/assets/dish-kebabs.jpg',
+    image: asset('dish-kebabs.jpg'),
     imagePosition: 'center center',
     alt: 'Assorted Indian tandoori seekh kebabs and malai chicken tikka on a dark slate board with mint chutney'
   },
@@ -80,7 +84,7 @@ export const SIGNATURE_DISHES = [
     category: 'South Indian',
     description:
       'Golden, crisp dosas, steamed classics, and regional favourites paired with slow-simmered sambar and freshly ground coconut and tomato chutneys.',
-    image: '/assets/dish-south-indian.jpg',
+    image: asset('dish-south-indian.jpg'),
     imagePosition: 'center center',
     alt: 'Crisp golden South Indian Masala Dosa served on a banana leaf tray with sambar and chutneys'
   },
@@ -90,14 +94,14 @@ export const SIGNATURE_DISHES = [
     category: 'Chinese',
     description:
       'High-flame wok-tossed noodles, fried rice, and bold Indo-Chinese plates crafted to share around the table with family and friends.',
-    image: '/assets/dish-chinese.jpg',
+    image: asset('dish-chinese.jpg'),
     imagePosition: 'center 68%',
     alt: 'Wok-tossed Indo-Chinese spiced noodles garnished with chillies and onions'
   }
 ];
 
 export const MENU_ITEMS = [
-  // BIRYANI (Provisional sample items)
+  // BIRYANI
   {
     id: 'menu-chicken-dum-biryani',
     name: 'Hyderabadi Chicken Dum Biryani',
@@ -106,7 +110,7 @@ export const MENU_ITEMS = [
     description:
       'Fragrant basmati rice layered over spiced chicken, saffron milk, mint, and browned onions, sealed and steamed in traditional dum style.',
     price: null,
-    image: '/assets/dish-biryani.jpg',
+    image: asset('dish-biryani.jpg'),
     imagePosition: 'center 58%',
     alt: 'Hyderabadi Chicken Dum Biryani served with mint and cooling raita'
   },
@@ -118,12 +122,12 @@ export const MENU_ITEMS = [
     description:
       'Seasonal vegetables and paneer simmered in whole garam masala, layered with saffron-infused basmati rice and served with cooling raita.',
     price: null,
-    image: '/assets/hero-dining.jpg',
+    image: asset('hero-dining.jpg'),
     imagePosition: '28% 68%',
     alt: 'Aromatic saffron dum biryani served in a hammered copper handi'
   },
 
-  // STARTERS (Provisional sample items)
+  // STARTERS
   {
     id: 'menu-chicken-65',
     name: 'Chicken 65',
@@ -132,7 +136,7 @@ export const MENU_ITEMS = [
     description:
       'Crisp marinated bites tossed with tempered curry leaves, garlic, and red chilli spice blend — an enduring crowd favourite.',
     price: null,
-    image: '/assets/dish-chicken-65.jpg',
+    image: asset('dish-chicken-65.jpg'),
     imagePosition: 'center center',
     alt: 'Crispy Chicken 65 garnished with curry leaves and lime'
   },
@@ -144,12 +148,12 @@ export const MENU_ITEMS = [
     description:
       'Char-finished cottage cheese medallions dusted with chaat masala, roasted cumin, and served with cooling mint-coriander dip.',
     price: null,
-    image: '/assets/dish-paneer-tikka.jpg',
+    image: asset('dish-paneer-tikka.jpg'),
     imagePosition: 'center center',
     alt: 'Char-finished spiced paneer starter served with green chutney'
   },
 
-  // KEBABS (Provisional sample items)
+  // KEBABS
   {
     id: 'menu-paneer-tikka',
     name: 'Chargrilled Paneer Tikka',
@@ -158,7 +162,7 @@ export const MENU_ITEMS = [
     description:
       'Soft paneer marinated in spiced yoghurt and ajwain, blistered in the clay tandoor with bell peppers and sweet red onions.',
     price: null,
-    image: '/assets/dish-paneer-tikka.jpg',
+    image: asset('dish-paneer-tikka.jpg'),
     imagePosition: 'center center',
     alt: 'Chargrilled Paneer Tikka with peppers and mint chutney'
   },
@@ -170,12 +174,12 @@ export const MENU_ITEMS = [
     description:
       'A curated assortment of smoky seekh kebabs and tender malai tikka brushed with ghee, served with fresh mint chutney.',
     price: null,
-    image: '/assets/dish-kebabs.jpg',
+    image: asset('dish-kebabs.jpg'),
     imagePosition: 'center center',
     alt: 'Assorted tandoori kebabs on dark slate platter'
   },
 
-  // NORTH INDIAN (Provisional sample items)
+  // NORTH INDIAN
   {
     id: 'menu-butter-chicken',
     name: 'Classic Butter Chicken & Garlic Naan',
@@ -184,7 +188,7 @@ export const MENU_ITEMS = [
     description:
       'Char-grilled chicken simmered in a velvety tomato-cashew makhani gravy finished with butter and fenugreek, ideal with crisp garlic naan.',
     price: null,
-    image: '/assets/dish-north-indian.jpg',
+    image: asset('dish-north-indian.jpg'),
     imagePosition: 'center 62%',
     alt: 'Rich Butter Chicken curry bowl served with rice and chutneys'
   },
@@ -196,12 +200,12 @@ export const MENU_ITEMS = [
     description:
       'Cottage cheese simmered in slow-reduced spiced tomato gravy with aromatic butter and cream, paired with warm clay-oven breads.',
     price: null,
-    image: '/assets/about-hospitality.jpg',
+    image: asset('about-hospitality.jpg'),
     imagePosition: 'center 72%',
     alt: 'Creamy North Indian makhani curry served with fresh naan'
   },
 
-  // SOUTH INDIAN (Provisional sample items)
+  // SOUTH INDIAN
   {
     id: 'menu-masala-dosa',
     name: 'Crisp Ghee Masala Dosa',
@@ -210,7 +214,7 @@ export const MENU_ITEMS = [
     description:
       'Fermented golden crepe roasted with clarified butter, filled with tempered potato masala and served with sambar and dual chutneys.',
     price: null,
-    image: '/assets/dish-south-indian.jpg',
+    image: asset('dish-south-indian.jpg'),
     imagePosition: 'center center',
     alt: 'Crisp South Indian Masala Dosa with sambar and coconut chutney'
   },
@@ -222,12 +226,12 @@ export const MENU_ITEMS = [
     description:
       'Comforting South Indian breakfast and evening tiffin staples served warm with freshly tempered lentil sambar and house chutneys.',
     price: null,
-    image: '/assets/dish-south-indian.jpg',
+    image: asset('dish-south-indian.jpg'),
     imagePosition: 'center 30%',
     alt: 'South Indian tiffin platter with sambar and chutneys'
   },
 
-  // CHINESE (Provisional sample items)
+  // CHINESE
   {
     id: 'menu-hakka-noodles',
     name: 'Wok-Tossed Chilli Garlic Noodles',
@@ -236,7 +240,7 @@ export const MENU_ITEMS = [
     description:
       'Smoky wok-seared noodles tossed with shredded cabbage, peppers, scallions, and savoury soy-garlic seasoning.',
     price: null,
-    image: '/assets/dish-chinese.jpg',
+    image: asset('dish-chinese.jpg'),
     imagePosition: 'center 68%',
     alt: 'Wok-tossed spicy garlic noodles in a bowl'
   },
@@ -248,12 +252,12 @@ export const MENU_ITEMS = [
     description:
       'Crisp vegetable dumplings and wok-tossed classics glazed in a bold ginger, garlic, and spring-onion soy reduction.',
     price: null,
-    image: '/assets/dish-chinese.jpg',
+    image: asset('dish-chinese.jpg'),
     imagePosition: 'center 80%',
     alt: 'Indo-Chinese stir-fried noodles and savoury glaze'
   },
 
-  // BEVERAGES (Provisional sample items)
+  // BEVERAGES
   {
     id: 'menu-masala-chai',
     name: 'House Spiced Masala Chai',
@@ -262,7 +266,7 @@ export const MENU_ITEMS = [
     description:
       'Slow-brewed Assam tea infused with crushed ginger, green cardamom, and warm whole spices — made for unhurried conversations.',
     price: null,
-    image: '/assets/dish-beverages.jpg',
+    image: asset('dish-beverages.jpg'),
     imagePosition: 'center center',
     alt: 'Warm cup of spiced Indian masala chai with cardamom and tea leaves'
   },
@@ -274,7 +278,7 @@ export const MENU_ITEMS = [
     description:
       'Refreshing house coolers and churned yoghurt drinks crafted to balance bold tandoori spices and coastal heat.',
     price: null,
-    image: '/assets/dish-beverages.jpg',
+    image: asset('dish-beverages.jpg'),
     imagePosition: 'center 42%',
     alt: 'Craft Indian beverage served with aromatic whole spices'
   }
@@ -285,7 +289,7 @@ export const GALLERY_IMAGES = [
     id: 'gal-interior',
     title: 'Warm Contemporary Dining Room',
     caption: 'Designed for relaxed family dinners, friend catch-ups, and unhurried evenings.',
-    image: '/assets/gallery-interior.jpg',
+    image: asset('gallery-interior.jpg'),
     imagePosition: 'center center',
     alt: 'Contemporary restaurant interior with warm charcoal walls, gold accents, and soft pendant lighting',
     span: 'wide'
@@ -294,7 +298,7 @@ export const GALLERY_IMAGES = [
     id: 'gal-biryani',
     title: 'Handi Dum Biryani',
     caption: 'Fragrant saffron basmati rice and aromatic spices served warm to the table.',
-    image: '/assets/dish-biryani.jpg',
+    image: asset('dish-biryani.jpg'),
     imagePosition: 'center 55%',
     alt: 'Hyderabadi Chicken Dum Biryani garnished with crispy onions and mint',
     span: 'tall'
@@ -303,7 +307,7 @@ export const GALLERY_IMAGES = [
     id: 'gal-hospitality',
     title: 'Shared Around the Table',
     caption: 'Moments made richer when plates, stories, and laughter are shared.',
-    image: '/assets/about-hospitality.jpg',
+    image: asset('about-hospitality.jpg'),
     imagePosition: 'center center',
     alt: 'Friends and family sharing a warm Indian dinner spread around a dark wooden table',
     span: 'normal'
@@ -312,7 +316,7 @@ export const GALLERY_IMAGES = [
     id: 'gal-kebabs',
     title: 'Fresh From the Tandoor',
     caption: 'Smoky skewers and char-grilled favourites straight from the clay oven.',
-    image: '/assets/dish-kebabs.jpg',
+    image: asset('dish-kebabs.jpg'),
     imagePosition: 'center center',
     alt: 'Tandoori kebab platter served with mint chutney and charred lemon',
     span: 'normal'
@@ -321,7 +325,7 @@ export const GALLERY_IMAGES = [
     id: 'gal-group',
     title: 'Candlelit Group Tables',
     caption: 'Inviting table settings ready to welcome gatherings big and small in Nagaram.',
-    image: '/assets/gallery-group.jpg',
+    image: asset('gallery-group.jpg'),
     imagePosition: 'center 62%',
     alt: 'Warmly lit group dining table set with plates and glowing candles',
     span: 'normal'
@@ -330,7 +334,7 @@ export const GALLERY_IMAGES = [
     id: 'gal-spread',
     title: 'An Evening Spread',
     caption: 'Crafted dishes, warm lighting, and hospitality at the heart of every visit.',
-    image: '/assets/hero-dining.jpg',
+    image: asset('hero-dining.jpg'),
     imagePosition: 'center center',
     alt: 'Full Indian dining spread with copper handi, naan, and kebabs under warm evening light',
     span: 'wide'
