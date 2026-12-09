@@ -17,7 +17,7 @@ export default function About() {
           <div className="about-media">
             <figure className="about-media__frame">
               <img
-                src="/assets/about-hospitality.jpg"
+                src={`${import.meta.env.BASE_URL}assets/about-hospitality.jpg`}
                 alt="Friends and family sharing fresh naan, aromatic biryani, and Indian curries around a warmly lit table"
                 className="about-media__img"
                 loading="lazy"

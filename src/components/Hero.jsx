@@ -8,7 +8,7 @@ export default function Hero({ onOpenWhatsAppPlaceholder }) {
     <section id="home" className="hero" aria-label="Welcome to Rampally Hi Street">
       <div className="hero__media" aria-hidden="true">
         <img
-          src="/assets/hero-dining.jpg"
+          src={`${import.meta.env.BASE_URL}assets/hero-dining.jpg`}
           alt=""
           className="hero__img"
           fetchPriority="high"
